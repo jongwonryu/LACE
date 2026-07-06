@@ -1,0 +1,54 @@
+# Python/runtime
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Logs and experiment outputs
+logs/
+runs/
+wandb/
+outputs/
+checkpoint-*/
+ft_sd*/
+ft_ip_adapter/
+ft_dip_adapter/
+
+# Large local assets
+dataset/
+stable_diffusion/
+dinov2/
+ip_adapter/models/
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.zip
+*.tar
+*.tar.gz
+
+# Local result snapshots and paper files
+*.jpg
+*.jpeg
+*.png
+*.pdf
+
+# Scratch scripts/configs from local experiments
+7*/
+*_config.txt
+train_*.bash
+train_ip_adapter.py
+ip_adapter/README.md
+ip_adapter/fig1.png
+ip_adapter/gitattributes
+ip_adapter/ie_adapter.py
+sd_*.py
+resit_inference.py
+pipeline_stable_diffusion_img2img_dt.py
+detach.py
+meta_data_json.py
+cub_processing.py
+multi_edit.py
+unzip.py
+CUB_domain.csv
